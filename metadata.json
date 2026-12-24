@@ -1,0 +1,10 @@
+{
+  "name": "Ukanauka",
+  "description": "Interaktywna aplikacja do nauki języka włoskiego (CEFR Intro–A2) z ścieżką nauki, ćwiczeniami i systemem postępów.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
